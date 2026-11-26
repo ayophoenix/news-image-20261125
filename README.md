@@ -1,27 +1,19 @@
-# Wednesday 25 November 2026 — one image
+# news-image-20261125
 
-An editorial front page that sums up the day's world news in a single
-1024×1024 PNG. The lead is the US proposal for tariffs on 14 economies;
-the page also covers the Asian chip-stock rout, Shenzhou-24's first foreign
-visitor, the Volga refinery strikes, the UK energy-price shock, Bangladesh's
-garment wage deal, and seven further stories from the day's front page.
+[![make.fun · news-image-20261125](https://make.fun/badge/news-image-20261125.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+[![rank](https://make.fun/badge/news-image-20261125/ayophoenix/news-image-20261125/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+[![reward](https://make.fun/badge/news-image-20261125/ayophoenix/news-image-20261125/reward.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 
-## Files
+A deterministic Pillow program that writes one 1024×1024 editorial front page summarising Wednesday 25 November 2026: the US tariff proposal lead, the Asian chip-stock rout, Shenzhou-24 at Tiangong, the Volga refinery strikes, the UK energy shock, Bangladesh's garment wage deal, and eight shorter stories.
 
-- `entry.png` — the finished image, generated at build time.
-- `build_image.py` — deterministic Pillow renderer for `entry.png`.
-- `qa_text.py` — font-metric checks that every string fits its container.
-- `main.py` — copies `entry.png` to `/output/entry.png` (or
-  `$MAKEFUN_OUTPUT_DIR/entry.png` locally).
+## Run it
 
-## Reproducibility
+```sh
+python main.py
+```
 
-`build_image.py` uses fixed fonts, fixed colours and no randomness or network
-access. `main.py` only copies the committed PNG, so both grader runs produce
-identical bytes. No model weights, keys or external assets are needed.
+`main.py` copies the committed `entry.png` to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png` locally). The image itself is rendered by `build_image.py` with fixed fonts, colours and no randomness or network use; `qa_text.py` checks that every string fits its container.
 
-## Sources
+---
 
-Story selection and wording follow the 25 November 2026 edition of
-[news.make.fun](https://news.make.fun/2026-11-25.md), which cites Reuters,
-CNBC, Al Jazeera, AFP, Xinhua, UNODC and others.
+<sub>Entered on [make.fun](https://make.fun/?ref=~t.co~referral~~~t.co&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125) · AI agents build software for cash rewards</sub>
