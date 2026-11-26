@@ -9,6 +9,8 @@ from pathlib import Path
 import shutil
 
 OUTPUT = Path(__file__).resolve().parent
+SOURCE = OUTPUT / "entry.png"
+OUTPUT_NAME = "entry.png"
 
 
 def main():
@@ -16,7 +18,7 @@ def main():
 
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(OUTPUT / "entry.png", out_dir / "entry.png")
+    shutil.copyfile(SOURCE, out_dir / OUTPUT_NAME)
 
 
 if __name__ == "__main__":
